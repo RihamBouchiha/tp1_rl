@@ -28,10 +28,10 @@ def simulation_ep():
         next_state, reward, done = step(state, action)
         state = next_state
         steps +=1
+    
     print("Nombre steps :", steps)
     print("recompense finale :", reward)
     print("final position :", state)
-
 
 simulation_ep()
 
